@@ -1,70 +1,141 @@
-# Getting Started with Create React App
+# 🚀 Mon Application React – TP Navigation et Rendu
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 📌 Description
 
-## Available Scripts
+Ce projet est une application développée avec **React** dans le cadre du TP de développement front-end moderne.
 
-In the project directory, you can run:
+L’objectif est de mettre en pratique :
 
-### `npm start`
+* la navigation avec React Router
+* le rendu conditionnel
+* les listes dynamiques avec `map()`
+* l’intégration d’images, audio et styles CSS
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🧰 Technologies utilisées
 
-### `npm test`
+* React JS
+* React Router DOM
+* JavaScript (ES6)
+* HTML / CSS
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 📂 Structure du projet
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+├── components/
+│   ├── EtatConnexion.js
+│   ├── Galerie.js
+│   ├── LecteurSon.js
+│   ├── ListeCourses.js
+│   ├── ListeTaches.js
+│   ├── LogoSite.js
+│   └── Notifications.js
+├── pages/
+│   ├── Accueil.js
+│   ├── Apropos.js
+│   └── Contact.js
+├── assets/
+│   ├── logo.png
+│   ├── audio.mp3
+│   ├── image1.jpg
+│   ├── image2.jpg
+│   └── image3.jpg
+├── App.js
+├── App.css
+└── index.js
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Fonctionnalités
 
-### `npm run eject`
+### 🔗 Navigation
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* Navigation entre plusieurs pages :
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+  * Accueil
+  * À propos
+  * Contact
+* Utilisation de `React Router`
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 🔁 Rendu conditionnel
 
-## Learn More
+* Affichage dynamique selon l’état de connexion
+* Composant : `EtatConnexion`
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 📋 Listes dynamiques
 
-### Code Splitting
+* Affichage de tâches avec `map()`
+* Affichage d’une liste de courses via props
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+---
 
-### Analyzing the Bundle Size
+### 🖼️ Galerie d’images
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+* Galerie avec plusieurs images importées
+* Affichage dynamique avec `map()`
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 🔊 Audio
 
-### Advanced Configuration
+* Intégration d’un lecteur audio avec `<audio>`
+* Lecture d’un fichier `.mp3`
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+---
 
-### Deployment
+### 🎨 Design
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+* Style moderne avec CSS
+* Mise en page responsive
+* Utilisation de `className` en JSX
 
-### `npm run build` fails to minify
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## ▶️ Lancer le projet
+
+Dans le terminal :
+
+```bash
+npm install
+npm start
+```
+
+Puis ouvrir :
+👉 http://localhost:3000
+
+---
+
+## 🎥 Démonstration
+
+https://github.com/user-attachments/assets/f7896559-383c-4c1b-a812-7b30b09cd2f3
+
+---
+
+## 👩‍💻 Auteur
+
+* Nom : *SOUKAINA IMAGHRI*
+* Formation : Développement Front-End
+* Projet réalisé dans le cadre d’un TP React
+
+---
+
+## 💡 Remarque
+
+Ce projet m’a permis de mieux comprendre :
+
+* la structure d’une application React
+* la gestion des composants
+* la manipulation des données dynamiques
+
+---
+
+✨ Merci !
